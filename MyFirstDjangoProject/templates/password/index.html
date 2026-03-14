@@ -1,0 +1,15 @@
+{% extends "password/base.html" %}
+{% block content %}
+    <div class="header">
+        <h1>Anime Collections</h1>
+        <p>Your gateway to the world of anime merchandise</p>
+    </div>
+    <div class="main">
+        <h2>Welcome!</h2>
+        <p>Discover exclusive anime figures, posters, and collectibles. Join our community and start your collection today!</p>
+        <a href="{% url 'password:registration' %}" class="cta-btn">Explore Now</a>
+    </div>
+    <div class="footer">
+        &copy; 2024 Anime Collections. All rights reserved.
+    </div>
+{% endblock %}

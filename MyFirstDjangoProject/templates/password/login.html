@@ -1,0 +1,18 @@
+{% extends 'password/base.html' %}
+{% block content %}
+<div class="jumbotron">
+    <h1>Please Login</h1>
+    <form action="{% url 'password:user_login' %}" method="POST">
+        {% csrf_token %}
+        <label for="username">Username : </label>
+        <input type="text" name="username" placeholder="Enter Username">
+
+        <label for="password">Username : </label>
+        <input type="password" name="password" placeholder="Enter Password">
+
+        <input type="submit" name="Login" value="Login">
+
+    </form>
+</div>
+
+{% endblock %}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+{% load static %}
+<html>
+    <head>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="{% static 'css/style.css' %}">
+        <title>First App</title>
+
+    </head>
+
+    <body>
+        
+        <div>
+            <h1>This is the table of all the authors we have</h1>
+            {% if author_table %}
+            <table border="1px">
+                <thead>
+                    <th>Name</th>
+                    <th>Pen Name</th>
+                    <th>DOB</th>
+                    <th>Email ID</th>
+                    <th>Alive?</th>
+                </thead>
+
+                {% for auth in author_table %}
+                <tr>
+                    <td>{{ auth.auth_name }}</td>
+                    <td>{{ auth.auth_penname }}</td>
+                    <td>{{ auth.auth_DOB }}</td>
+                    <td>{{ auth.auth_email }}</td>
+                    <td>{{ auth.auth_living }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+            {% else %}
+            <p>No Autor Data Found!!!</p>
+            {% endif %}
+
+
+        <!-- <h1>Hello This is Index.html</h1>
+        {{ insert_me }}
+        <h1>This is a Funny Picture</h1>
+        <img src="{% static 'images/Funny.jpg' %}" alt="Funny Pic Didnot Load"> -->
+        </div>
+    </body>
+</html>
